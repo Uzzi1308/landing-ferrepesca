@@ -1,0 +1,27 @@
+---
+type Props = {
+  href: string;
+  variant?: "primary" | "secondary" | "outline" | "light";
+  label: string;
+};
+
+const { href, variant = "primary", label } = Astro.props;
+
+const classes = {
+  primary: "bg-accent text-primary-dark hover:bg-white focus-visible:outline-primary-dark",
+  secondary: "bg-primary text-white hover:bg-primary-dark",
+  outline: "border border-primary text-primary-dark hover:border-accent hover:bg-surface",
+  light: "bg-white text-primary-dark hover:bg-accent",
+};
+---
+
+<a
+  href={href}
+  class:list={[
+    "micro-button inline-flex min-h-11 items-center justify-center gap-2 border border-transparent px-5 py-3 text-sm font-extrabold transition rounded-xl",
+    classes[variant],
+  ]}
+>
+  <slot />
+  <span>{label}</span>
+</a>

@@ -1,0 +1,93 @@
+---
+import { MessageCircle, Menu, X } from "@lucide/astro";
+import LogoSlot from "./LogoSlot.astro";
+import { createWhatsAppUrl } from "@utils/whatsapp";
+
+const links = [
+  { href: "#catalogo", label: "Catálogo" },
+  { href: "#nosotros", label: "Nosotros" },
+  { href: "#marcas", label: "Marcas" },
+  { href: "#galeria", label: "Galería" },
+  { href: "#ubicacion", label: "Ubicación" },
+  { href: "#contacto", label: "Contacto" },
+];
+---
+
+<header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/80 backdrop-blur-md transition-shadow duration-300">
+  <nav class="mx-auto flex min-h-[72px] max-w-7xl items-center justify-between gap-6 px-6 lg:px-8" aria-label="Navegación principal">
+    <!-- Logo -->
+    <a href="#inicio" class="shrink-0" aria-label="Ir al inicio">
+      <LogoSlot />
+    </a>
+
+    <!-- Enlaces desktop -->
+    <div class="hidden items-center gap-1 lg:flex">
+      {links.map((link) => (
+        <a
+          class="relative px-3 py-2 text-sm font-semibold text-slate-600 transition-colors duration-200 hover:text-primary-dark focus:outline-none after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-accent after:transition-all after:duration-300 hover:after:w-full"
+          href={link.href}
+        >
+          {link.label}
+        </a>
+      ))}
+    </div>
+
+    <!-- Botón WhatsApp desktop -->
+    <a
+      class="hidden items-center gap-2 rounded-lg bg-accent px-5 py-2.5 text-sm font-bold text-primary-dark shadow-sm transition-all duration-200 hover:bg-primary hover:text-white hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary/50 lg:inline-flex"
+      href={createWhatsAppUrl("Hola, me interesa solicitar una cotización con Ferrepesca.")}
+    >
+      <MessageCircle size={18} aria-hidden="true" />
+      Cotizar por WhatsApp
+    </a>
+
+    <!-- Botón menú móvil -->
+    <button
+      class="inline-flex size-11 items-center justify-center rounded-lg border border-slate-300 text-primary-dark transition hover:bg-slate-50 lg:hidden"
+      type="button"
+      data-menu-toggle
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      aria-label="Abrir menú"
+    >
+      <Menu class="menu-open" size={24} aria-hidden="true" />
+      <X class="menu-close hidden" size={24} aria-hidden="true" />
+    </button>
+  </nav>
+
+  <!-- Menú móvil -->
+  <div id="mobile-menu" class="hidden border-t border-slate-200/80 bg-white/95 backdrop-blur-sm lg:hidden" data-mobile-menu>
+    <div class="mx-auto grid max-w-7xl gap-1 px-6 py-4 lg:px-8">
+      {links.map((link) => (
+        <a
+          class="border-b border-slate-100 py-3 text-base font-semibold text-slate-700 transition duration-200 hover:text-primary-dark hover:pl-2"
+          href={link.href}
+        >
+          {link.label}
+        </a>
+      ))}
+      <a
+        class="mt-3 inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-5 py-3 text-sm font-bold text-primary-dark transition hover:bg-primary hover:text-white"
+        href={createWhatsAppUrl("Hola, me interesa solicitar una cotización con Ferrepesca.")}
+      >
+        <MessageCircle size={18} aria-hidden="true" />
+        Cotizar por WhatsApp
+      </a>
+    </div>
+  </div>
+</header>
+
+<script>
+  const toggle = document.querySelector("[data-menu-toggle]");
+  const menu = document.querySelector("[data-mobile-menu]");
+  const openIcon = document.querySelector(".menu-open");
+  const closeIcon = document.querySelector(".menu-close");
+
+  toggle?.addEventListener("click", () => {
+    const isOpen = toggle.getAttribute("aria-expanded") === "true";
+    toggle.setAttribute("aria-expanded", String(!isOpen));
+    menu?.classList.toggle("hidden", isOpen);
+    openIcon?.classList.toggle("hidden", !isOpen);
+    closeIcon?.classList.toggle("hidden", isOpen);
+  });
+</script>

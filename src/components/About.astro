@@ -1,0 +1,261 @@
+---
+import { BadgeCheck, Boxes, MapPin } from "@lucide/astro";
+
+const aboutTabs = [
+  {
+    id: "historia",
+    label: "Historia",
+    eyebrow: "Desde 1951",
+    image: "/images/about/historia.png",
+    imageAlt: "Historia de Ferrepesca",
+    title: "Una historia local que evolucionó con sus clientes",
+    paragraphs: [
+      "Ferrepesca tiene sus orígenes en 1951, cuando José María López Amesquita fundó en Tepic, Nayarit, un negocio dedicado a abarrotes y licores.",
+      "Con el paso del tiempo, la tienda diversificó su oferta con artículos de jarcería, ferretería, pesca y campo. En el año 2000 adoptó el nombre comercial Ferrepesca, reflejando su nueva orientación hacia productos pesqueros, agrícolas y de ferretería.",
+    ],
+  },
+  {
+    id: "mision",
+    label: "Misión",
+    eyebrow: "Nuestro propósito",
+    image: "/images/about/mision.jpg",
+    imageAlt: "Misión de Ferrepesca",
+    title: "Impulsar sectores productivos con soluciones útiles",
+    paragraphs: [
+      "Impulsar la transformación sostenible de los sectores pesquero y agrícola mediante soluciones innovadoras, desarrollo tecnológico y estrategias digitales.",
+      "Buscamos fortalecer la productividad, competitividad y conexión de nuestros clientes con los mercados actuales y del futuro.",
+    ],
+  },
+  {
+    id: "vision",
+    label: "Visión",
+    eyebrow: "Hacia dónde vamos",
+    image: "/images/about/vision.jpg",
+    imageAlt: "Visión de Ferrepesca",
+    title: "Ser una referencia en el sector agropesquero",
+    paragraphs: [
+      "Ser la empresa líder e inspiradora en el sector agropesquero, reconocida por su capacidad de crear valor a través de la transformación digital.",
+      "Ferrepesca busca posicionarse como primera elección mediante comercio electrónico, marketing de contenido y una propuesta conectada con consumidores conscientes.",
+    ],
+  },
+];
+---
+
+<section id="nosotros" class="min-h-screen bg-white py-16 lg:py-20">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8" data-about-tabs>
+    <div class="grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-12">
+      <!-- Columna imagen con fondo azul, altura reducida -->
+      <div class="relative flex items-center overflow-hidden rounded-2xl bg-primary/10 shadow-xl" style="min-height: 300px; max-height: 570px;">
+        {aboutTabs.map((tab, index) => (
+          <div
+            class:list={[
+              "about-image-panel absolute inset-0 transition-all duration-500 ease-out",
+              index === 0
+                ? "is-active visible opacity-100"
+                : "invisible opacity-0",
+            ]}
+            data-about-image={tab.id}
+          >
+            <img
+              src={tab.image}
+              alt={tab.imageAlt}
+              class="h-full w-full object-cover object-center"
+              loading={index === 0 ? "eager" : "lazy"}
+            />
+            <!-- Overlay sutil -->
+            <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
+          </div>
+        ))}
+        <!-- Etiqueta decorativa que cambia según pestaña activa -->
+        <div class="absolute bottom-6 left-6 z-10 rounded-full bg-white/90 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-primary-dark shadow-md" data-about-eyebrow>
+          {aboutTabs[0].eyebrow}
+        </div>
+      </div>
+
+      <!-- Columna contenido -->
+      <div>
+        <!-- Kicker -->
+        <p class="inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary">
+          Sobre Ferrepesca
+        </p>
+
+        <h2 class="mt-4 text-4xl font-black leading-tight text-primary-dark sm:text-5xl">
+          Una <span class="text-primary">historia</span> que sigue creciendo
+        </h2>
+
+        <!-- Pestañas (sistema de navegación) -->
+        <div
+          class="mt-8 flex flex-wrap gap-2 border-b border-slate-200"
+          role="tablist"
+          aria-label="Información de Ferrepesca"
+        >
+          {aboutTabs.map((tab, index) => (
+            <button
+              type="button"
+              class:list={[
+                "about-tab relative px-5 py-3 text-sm font-bold transition-all duration-300",
+                "hover:text-primary-dark focus:outline-none",
+                index === 0
+                  ? "is-active text-primary-dark"
+                  : "text-slate-500 hover:text-primary-dark",
+              ]}
+              data-about-tab={tab.id}
+              role="tab"
+              aria-selected={index === 0 ? "true" : "false"}
+              aria-controls={`about-panel-${tab.id}`}
+            >
+              {tab.label}
+              <!-- Indicador azul (línea inferior) -->
+              <span
+                class:list={[
+                  "absolute -bottom-px left-0 h-0.5 bg-accent transition-all duration-300",
+                  index === 0 ? "w-full" : "w-0",
+                ]}
+                aria-hidden="true"
+              ></span>
+            </button>
+          ))}
+        </div>
+
+        <!-- Paneles de contenido -->
+        <div class="relative mt-6">
+          {aboutTabs.map((tab, index) => (
+            <article
+              id={`about-panel-${tab.id}`}
+              class:list={[
+                "about-content-panel rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/5 transition-all duration-500 ease-out",
+                index === 0
+                  ? "is-active visible opacity-100 translate-y-0"
+                  : "invisible absolute inset-0 opacity-0 translate-y-4",
+              ]}
+              data-about-panel={tab.id}
+              role="tabpanel"
+            >
+              <p class="text-sm font-bold uppercase tracking-wider text-primary">
+                {tab.eyebrow}
+              </p>
+              <h3 class="mt-2 text-2xl font-black text-primary-dark">
+                {tab.title}
+              </h3>
+              <div class="mt-4 grid gap-3 text-base leading-relaxed text-slate-700">
+                {tab.paragraphs.map((paragraph) => (
+                  <p>{paragraph}</p>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <!-- Datos destacados -->
+        <div class="mt-10 grid gap-5 sm:grid-cols-3">
+          {[
+            {
+              icon: BadgeCheck,
+              title: "Desde 1951",
+              text: "Una trayectoria que nace en Tepic, Nayarit.",
+            },
+            {
+              icon: Boxes,
+              title: "Variedad",
+              text: "Pesca, campo, ferretería y artículos para el hogar.",
+            },
+            {
+              icon: MapPin,
+              title: "Comercio local",
+              text: "Cercanía con la comunidad y sus necesidades.",
+            },
+          ].map((item) => {
+            const Icon = item.icon;
+            return (
+              <div
+                class="group rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/5 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:ring-primary/30"
+              >
+                <div class="inline-flex rounded-xl bg-primary/10 p-3 text-primary transition-colors group-hover:bg-primary group-hover:text-white">
+                  <Icon size={28} aria-hidden="true" />
+                </div>
+                <h3 class="mt-4 text-lg font-bold text-slate-900">
+                  {item.title}
+                </h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-600">
+                  {item.text}
+                </p>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function() {
+    const root = document.querySelector("[data-about-tabs]");
+    if (!root) return;
+
+    const tabs = Array.from(root.querySelectorAll("[data-about-tab]"));
+    const panels = Array.from(root.querySelectorAll("[data-about-panel]"));
+    const images = Array.from(root.querySelectorAll("[data-about-image]"));
+    const eyebrowLabel = root.querySelector("[data-about-eyebrow]");
+
+    function activateTab(id) {
+      // Botones
+      tabs.forEach((tab) => {
+        const isActive = tab.dataset.aboutTab === id;
+        tab.classList.toggle("is-active", isActive);
+        tab.classList.toggle("text-primary-dark", isActive);
+        tab.classList.toggle("text-slate-500", !isActive);
+        tab.setAttribute("aria-selected", isActive ? "true" : "false");
+
+        // Indicador (línea)
+        const indicator = tab.querySelector("span");
+        if (indicator) {
+          indicator.classList.toggle("w-full", isActive);
+          indicator.classList.toggle("w-0", !isActive);
+        }
+      });
+
+      // Paneles
+      panels.forEach((panel) => {
+        const isActive = panel.dataset.aboutPanel === id;
+        panel.classList.toggle("is-active", isActive);
+        panel.classList.toggle("visible", isActive);
+        panel.classList.toggle("invisible", !isActive);
+        panel.classList.toggle("opacity-100", isActive);
+        panel.classList.toggle("opacity-0", !isActive);
+        panel.classList.toggle("translate-y-0", isActive);
+        panel.classList.toggle("translate-y-4", !isActive);
+        panel.classList.toggle("absolute", !isActive);
+      });
+
+      // Imágenes
+      images.forEach((img) => {
+        const isActive = img.dataset.aboutImage === id;
+        img.classList.toggle("is-active", isActive);
+        img.classList.toggle("visible", isActive);
+        img.classList.toggle("invisible", !isActive);
+        img.classList.toggle("opacity-100", isActive);
+        img.classList.toggle("opacity-0", !isActive);
+      });
+
+      // Actualizar etiqueta eyebrow
+      if (eyebrowLabel) {
+        const activeTab = aboutTabs.find(tab => tab.id === id);
+        if (activeTab) {
+          eyebrowLabel.textContent = activeTab.eyebrow;
+        }
+      }
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const id = tab.dataset.aboutTab;
+        if (id) activateTab(id);
+      });
+    });
+
+    // Inicializar
+    const firstId = tabs[0]?.dataset.aboutTab;
+    if (firstId) activateTab(firstId);
+  })();
+</script>

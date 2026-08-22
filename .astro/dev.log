@@ -1,0 +1,413 @@
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Generated 3ms","label":"types","level":"info"}
+{"message":"connected.","label":"vite","level":"info"}
+{"message":"Re-optimizing dependencies because vite config has changed","label":"vite","level":"info"}
+{"message":" astro  v7.2.4 ready in 2157 ms\n┃ Local    http://127.0.0.1:4321/","label":"SKIP_FORMAT","level":"info"}
+{"message":"watching for file changes...","label":null,"level":"info"}
+{"message":"[200] / 151ms","label":null,"level":"info"}
+{"message":"[200] / 77ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 110ms","label":null,"level":"info"}
+{"message":"src/components/Catalog.astro","label":"watch","level":"info"}
+{"message":"[200] / 102ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 102ms","label":null,"level":"info"}
+{"message":"src/components/Navbar.astro","label":"watch","level":"info"}
+{"message":"[200] / 95ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 92ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 87ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 109ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 107ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 125ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 89ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 90ms","label":null,"level":"info"}
+{"message":"[200] / 73ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 127ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 90ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 104ms","label":null,"level":"info"}
+{"message":"[200] / 62ms","label":null,"level":"info"}
+{"message":"[200] / 61ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 85ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 125ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 103ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 96ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[404] /catalogo/catalogo-ferrepesca.pdf 11ms","label":null,"level":"info"}
+{"message":"[200] / 84ms","label":null,"level":"info"}
+{"message":"[200] / 247ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"program reload","label":"vite","level":"info"}
+{"message":"public/favicon.svg","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 92ms","label":null,"level":"info"}
+{"message":"[200] / 71ms","label":null,"level":"info"}
+{"message":"[200] / 97ms","label":null,"level":"info"}
+{"message":"[200] / 103ms","label":null,"level":"info"}
+{"message":"[200] / 89ms","label":null,"level":"info"}
+{"message":"[200] / 98ms","label":null,"level":"info"}
+{"message":"[200] / 77ms","label":null,"level":"info"}
+{"message":"[200] / 119ms","label":null,"level":"info"}
+{"message":"[200] / 121ms","label":null,"level":"info"}
+{"message":"[200] / 107ms","label":null,"level":"info"}
+{"message":"[200] / 116ms","label":null,"level":"info"}
+{"message":"[200] / 93ms","label":null,"level":"info"}
+{"message":"[200] / 59ms","label":null,"level":"info"}
+{"message":"[200] / 86ms","label":null,"level":"info"}
+{"message":"[200] / 107ms","label":null,"level":"info"}
+{"message":"[200] / 109ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 71ms","label":null,"level":"info"}
+{"message":"[200] / 80ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 156ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 131ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 124ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 149ms","label":null,"level":"info"}
+{"message":"src/components/Catalog.astro","label":"watch","level":"info"}
+{"message":"[200] / 98ms","label":null,"level":"info"}
+{"message":"src/components/Catalog.astro","label":"watch","level":"info"}
+{"message":"[200] / 105ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 102ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 124ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 139ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 113ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 97ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 109ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 88ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 118ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 135ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 97ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 91ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 103ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 92ms","label":null,"level":"info"}
+{"message":"[200] / 143ms","label":null,"level":"info"}
+{"message":"[200] / 520ms","label":null,"level":"info"}
+{"message":"[200] / 85ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 156ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 4ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 11ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 151ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 93ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/placeholder-brand.svg 1ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 103ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/rapala.webp 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/rapala.webp 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/rapala.webp 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/rapala.webp 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[200] / 106ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/rapala.webp 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/rapala.webp 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/rapala.webp 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/rapala.webp 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 100ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 148ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 166ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 0ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 120ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 2ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 2ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 104ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[200] / 107ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 0ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"[404] /images/brands/surteck.png 1ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[404] /images/brands/surteck.png 13ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 181ms","label":null,"level":"info"}
+{"message":"[200] / 109ms","label":null,"level":"info"}
+{"message":"[200] / 81ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 55ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 130ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 75ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 393ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 520ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 96ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 149ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 119ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 181ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 111ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at C:/Users/uziel/Documents/Codex/2026-08-19/files-pasted-by-the-user-todo/work/src/components/CategorySelector.astro:6:12\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 157ms","label":null,"level":"info"}
+{"message":"[200] / 106ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at C:/Users/uziel/Documents/Codex/2026-08-19/files-pasted-by-the-user-todo/work/src/components/CategorySelector.astro:6:12\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 99ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 124ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 166ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at handleCompileResultErrors (C:\\Users\\uziel\\Documents\\Codex\\2026-08-19\\files-pasted-by-the-user-todo\\work\\node_modules\\astro\\dist\\core\\compile\\compile.js:57:8)\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at C:/Users/uziel/Documents/Codex/2026-08-19/files-pasted-by-the-user-todo/work/src/components/CategorySelector.astro:6:12\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at handleCompileResultErrors (C:\\Users\\uziel\\Documents\\Codex\\2026-08-19\\files-pasted-by-the-user-todo\\work\\node_modules\\astro\\dist\\core\\compile\\compile.js:57:8)\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at C:/Users/uziel/Documents/Codex/2026-08-19/files-pasted-by-the-user-todo/work/src/components/CategorySelector.astro:6:12\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at handleCompileResultErrors (C:\\Users\\uziel\\Documents\\Codex\\2026-08-19\\files-pasted-by-the-user-todo\\work\\node_modules\\astro\\dist\\core\\compile\\compile.js:57:8)\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at C:/Users/uziel/Documents/Codex/2026-08-19/files-pasted-by-the-user-todo/work/src/components/CategorySelector.astro:6:12\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[CompilerError] Expected `}` but found `:`\n  Stack trace:\n    at handleCompileResultErrors (C:\\Users\\uziel\\Documents\\Codex\\2026-08-19\\files-pasted-by-the-user-todo\\work\\node_modules\\astro\\dist\\core\\compile\\compile.js:57:8)\n    [...] See full stack trace in the browser, or rerun with --verbose.","label":null,"level":"error"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 91ms","label":null,"level":"info"}
+{"message":"[200] / 112ms","label":null,"level":"info"}
+{"message":"[200] / 123ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 142ms","label":null,"level":"info"}
+{"message":"[200] / 93ms","label":null,"level":"info"}
+{"message":"[200] / 91ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 132ms","label":null,"level":"info"}
+{"message":"[200] / 97ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 129ms","label":null,"level":"info"}
+{"message":"[200] / 97ms","label":null,"level":"info"}
+{"message":"[200] / 101ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 91ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 200ms","label":null,"level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"/src/styles/global.css","label":"watch","level":"info"}
+{"message":"[200] / 128ms","label":null,"level":"info"}

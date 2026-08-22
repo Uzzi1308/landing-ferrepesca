@@ -1,0 +1,39 @@
+---
+import { ArrowRight, MessageCircle } from "@lucide/astro";
+import ButtonLink from "./ButtonLink.astro";
+import { createWhatsAppUrl } from "@utils/whatsapp";
+---
+
+<section id="inicio" class="relative overflow-hidden bg-surface">
+  <div class="absolute inset-x-0 top-0 h-2 bg-primary-dark"></div>
+  <div class="section-shell grid min-h-[calc(100vh-5rem)] items-center gap-10 py-16 lg:grid-cols-[1.02fr_0.98fr] lg:py-20">
+    <div class="max-w-2xl">
+      <p class="section-kicker">Ferreteria, pesca y campo</p>
+      <h1 class="mt-4 text-4xl font-black leading-tight text-primary-dark sm:text-5xl lg:text-6xl">
+        Ferrepesca
+      </h1>
+      <p class="mt-6 max-w-xl text-lg leading-8 text-copy">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+      </p>
+      <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+        <ButtonLink href={createWhatsAppUrl("Hola, quiero cotizar productos con Ferrepesca.")} label="Cotizar por WhatsApp">
+          <MessageCircle size={18} aria-hidden="true" />
+        </ButtonLink>
+        <ButtonLink href="#catalogo" variant="outline" label="Ver catalogo">
+          <ArrowRight size={18} aria-hidden="true" />
+        </ButtonLink>
+      </div>
+    </div>
+
+    <div class="micro-card relative min-h-[360px] border border-slate-300 bg-white p-4 shadow-sm">
+      <div class="grid h-full min-h-[328px] place-items-center border border-dashed border-primary bg-surface text-center">
+        <div class="max-w-xs px-6">
+          <p class="text-sm font-extrabold uppercase text-primary-dark">imagen</p>
+          <p class="mt-3 text-sm leading-6 text-copy">
+            
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

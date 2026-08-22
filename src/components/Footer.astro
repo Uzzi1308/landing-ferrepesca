@@ -1,0 +1,109 @@
+---
+import LogoSlot from "./LogoSlot.astro";
+import { categories } from "@data/categories";
+import { siteConfig } from "@config/site";
+
+const links = [
+  { href: "#catalogo", label: "Catalogo" },
+  { href: "#nosotros", label: "Nosotros" },
+  { href: "#marcas", label: "Marcas" },
+  { href: "#galeria", label: "Galeria" },
+  { href: "#ubicacion", label: "Ubicacion" },
+  { href: "#contacto", label: "Contacto" },
+];
+---
+
+<footer class="relative bg-primary-dark pt-24 pb-14 text-white">
+
+  <!-- OLA SUPERIOR -->
+  <div
+    class="absolute inset-x-0 top-0 -translate-y-[1px] overflow-hidden leading-none"
+    aria-hidden="true"
+  >
+    <svg
+      class="relative block h-20 w-full min-w-[900px]"
+      viewBox="0 0 1440 100"
+      preserveAspectRatio="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="
+          M0,55
+          C120,85 220,85 340,55
+          C460,25 560,25 680,55
+          C800,85 900,85 1020,55
+          C1140,25 1240,25 1360,55
+          C1400,65 1420,68 1440,65
+          L1440,0
+          L0,0
+          Z
+        "
+        fill="currentColor"
+        class="text-white"
+      />
+    </svg>
+  </div>
+
+  <div class="section-shell grid gap-10 lg:grid-cols-[1.2fr_0.8fr_0.8fr_1fr]">
+
+    <div>
+      <LogoSlot variant="dark" />
+
+      <p class="mt-5 max-w-sm text-sm leading-6 text-white">
+        Ferretería, pesca, campo y soluciones para el día a día.
+      </p>
+    </div>
+
+    <div>
+      <h2 class="text-base font-extrabold text-white">
+        Enlaces
+      </h2>
+
+      <div class="mt-4 grid gap-2">
+        {links.map((link) => (
+          <a
+            class="nav-link text-sm text-white hover:text-accent"
+            href={link.href}
+          >
+            {link.label}
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-base font-extrabold text-white">
+        Categorias
+      </h2>
+
+      <div class="mt-4 grid gap-2">
+        {categories.slice(0, 6).map((category) => (
+          <a
+            class="nav-link text-sm text-white hover:text-accent"
+            href="#catalogo"
+          >
+            {category.name}
+          </a>
+        ))}
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-base font-extrabold text-white">
+        Contacto
+      </h2>
+
+      <div class="mt-4 grid gap-2 text-sm text-white">
+        <p>{siteConfig.contact.phone}</p>
+        <p>{siteConfig.contact.email}</p>
+        <p>Redes sociales pendientes</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section-shell mt-10 border-t border-white pt-6 text-sm text-white">
+    (c) {new Date().getFullYear()} Ferrepesca. Todos los derechos reservados.
+  </div>
+
+</footer>

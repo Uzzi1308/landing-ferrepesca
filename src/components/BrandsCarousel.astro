@@ -1,0 +1,129 @@
+---
+import { brands } from "@data/brands";
+
+// Dividir marcas en dos filas para el carrusel
+const topRow = brands.slice(0, Math.ceil(brands.length / 2));
+const bottomRow = brands.slice(Math.ceil(brands.length / 2));
+
+// Duplicar para efecto infinito (3 veces para más fluidez)
+const topRowInfinite = [...topRow, ...topRow, ...topRow];
+const bottomRowInfinite = [...bottomRow, ...bottomRow, ...bottomRow];
+---
+
+<section id="marcas" class="relative bg-gradient-to-b from-white to-slate-50/80 py-20">
+  <div class="section-shell relative z-10 text-center"> <!-- ⬅️ Agregado text-center -->
+    <p class="section-kicker inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary">
+      Marcas
+    </p>
+    <h2 class="mt-4 text-3xl font-black leading-tight sm:text-4xl">
+      Trabajamos con marcas que <span class="text-primary">conoces</span> y en las que <span class="text-primary">confías</span>.
+    </h2>
+    <p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-slate-600"> <!-- ⬅️ mx-auto para centrar -->
+      Seleccionamos marcas y productos para ofrecerte opciones que se adapten a diferentes necesidades y presupuestos.
+    </p>
+  </div>
+
+  <!-- Carrusel de marcas -->
+  <div class="relative mt-16 overflow-x-hidden"> <!-- ⬅️ Aumentado mt-12 a mt-16 -->
+    <!-- Desvanecido izquierdo -->
+    <div class="pointer-events-none absolute left-0 top-0 z-20 h-full w-24 bg-gradient-to-r from-white to-transparent lg:w-32"></div>
+    <!-- Desvanecido derecho -->
+    <div class="pointer-events-none absolute right-0 top-0 z-20 h-full w-24 bg-gradient-to-l from-white to-transparent lg:w-32"></div>
+
+    <div class="flex flex-col gap-12"> <!-- ⬅️ Cambiado gap-6 a gap-12 -->
+      <!-- Fila superior (dirección derecha) -->
+      <div class="">
+        <div class="brand-track animate-scroll-right flex gap-6">
+          {topRowInfinite.map((brand) => (
+            <div class="brand-card flex h-24 w-40 flex-shrink-0 items-center justify-center rounded-xl bg-white p-4 shadow-sm ring-1 ring-black/5 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:ring-primary/30 lg:h-28 lg:w-48">
+              <img
+                src={brand.logo}
+                alt={`Logo de ${brand.name}`}
+                loading="lazy"
+                class="max-h-12 w-auto object-contain lg:max-h-16"
+                width="180"
+                height="88"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Fila inferior (dirección izquierda) -->
+      <div class="">
+        <div class="brand-track animate-scroll-left flex gap-6">
+          {bottomRowInfinite.map((brand) => (
+            <div class="brand-card flex h-24 w-40 flex-shrink-0 items-center justify-center rounded-xl bg-white p-4 shadow-sm ring-1 ring-black/5 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:ring-primary/30 lg:h-28 lg:w-48">
+              <img
+                src={brand.logo}
+                alt={`Logo de ${brand.name}`}
+                loading="lazy"
+                class="max-h-12 w-auto object-contain lg:max-h-16"
+                width="180"
+                height="88"
+              />
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Animaciones de desplazamiento infinito - más lentas */
+  .animate-scroll-right {
+    animation: scrollRight 40s linear infinite; /* ⬅️ 25s → 40s */
+  }
+
+  .animate-scroll-left {
+    animation: scrollLeft 40s linear infinite; /* ⬅️ 25s → 40s */
+  }
+
+  @keyframes scrollRight {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-33.33%);
+    }
+  }
+
+  @keyframes scrollLeft {
+    0% {
+      transform: translateX(-33.33%);
+    }
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+  /* Pausar animación al hacer hover */
+  .brand-track:hover {
+    animation-play-state: paused;
+  }
+
+  /* Asegurar que los bordes de las tarjetas no se desborden */
+  .brand-track {
+    will-change: transform;
+  }
+
+  /* Ajustes para pantallas pequeñas */
+  @media (max-width: 640px) {
+    .brand-card {
+      width: 140px;
+      height: 80px;
+      padding: 0.75rem;
+    }
+    .brand-card img {
+      max-height: 40px;
+    }
+    .animate-scroll-right,
+    .animate-scroll-left {
+      animation-duration: 40s; 
+    }
+    .flex-col.gap-12 {
+      gap: 2rem; 
+    }
+  }
+</style>

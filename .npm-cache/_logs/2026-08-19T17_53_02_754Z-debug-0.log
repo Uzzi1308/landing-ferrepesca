@@ -1,0 +1,54 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\uziel\Documents\Codex\2026-08-19\files-pasted-by-the-user-todo\work\.npmrc
+5 silly config load:file:C:\Users\uziel\.npmrc
+6 silly config load:file:C:\Users\uziel\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install @lucide/astro
+8 verbose argv "install" "@lucide/astro" "--no-audit" "--no-fund" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\uziel\Documents\Codex\2026-08-19\files-pasted-by-the-user-todo\work\.npm-cache\_logs\2026-08-19T17_53_02_754Z-
+10 verbose logfile C:\Users\uziel\Documents\Codex\2026-08-19\files-pasted-by-the-user-todo\work\.npm-cache\_logs\2026-08-19T17_53_02_754Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @lucide/astro@*
+15 silly packumentCache full:https://registry.npmjs.org/@lucide%2fastro cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@lucide%2fastro 2068ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@lucide%2fastro set size:undefined disposed:false
+18 silly fetch manifest astro@^7.2.4
+19 silly packumentCache full:https://registry.npmjs.org/astro cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/npm 2736ms
+21 http fetch GET 200 https://registry.npmjs.org/astro 3402ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/astro set size:undefined disposed:false
+23 silly fetch manifest @astrojs/markdown-remark@7.2.4
+24 silly packumentCache full:https://registry.npmjs.org/@astrojs%2fmarkdown-remark cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@astrojs%2fmarkdown-remark 1043ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/@astrojs%2fmarkdown-remark set size:undefined disposed:false
+27 silly placeDep ROOT @lucide/astro@1.33.0 OK for: work@1.0.0 want: *
+28 silly fetch manifest @bruits/satteri-darwin-arm64@0.10.4
+29 silly packumentCache full:https://registry.npmjs.org/@bruits%2fsatteri-darwin-arm64 cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/@bruits%2fsatteri-darwin-arm64 642ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/@bruits%2fsatteri-darwin-arm64 set size:undefined disposed:false
+32 silly fetch manifest @bruits/satteri-linux-x64-musl@0.10.4
+33 silly packumentCache full:https://registry.npmjs.org/@bruits%2fsatteri-linux-x64-musl cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/@bruits%2fsatteri-linux-x64-musl 206ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/@bruits%2fsatteri-linux-x64-musl set size:undefined disposed:false
+36 silly placeDep node_modules/satteri @bruits/satteri-darwin-arm64@ REPLACE for: satteri@0.10.4 want: 0.10.4
+37 silly placeDep node_modules/satteri @bruits/satteri-linux-x64-musl@ REPLACE for: satteri@0.10.4 want: 0.10.4
+38 silly reify moves {}
+39 http cache @lucide/astro@https://registry.npmjs.org/@lucide/astro/-/astro-1.33.0.tgz 0ms (cache hit)
+40 silly tarball no local data for @lucide/astro@https://registry.npmjs.org/@lucide/astro/-/astro-1.33.0.tgz. Extracting by manifest.
+41 http fetch GET 200 https://registry.npmjs.org/@lucide/astro/-/astro-1.33.0.tgz 6330ms (cache miss)
+42 silly ADD node_modules/@lucide/astro
+43 verbose cwd C:\Users\uziel\Documents\Codex\2026-08-19\files-pasted-by-the-user-todo\work
+44 verbose os Windows_NT 10.0.26200
+45 verbose node v24.16.0
+46 verbose npm  v11.13.0
+47 notice
+47 notice New major version of npm available! 11.13.0 -> 12.0.2
+47 notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2
+47 notice To update run: npm install -g npm@12.0.2
+47 notice  { force: true, Symbol(proc-log.meta): true }
+48 verbose exit 0
+49 info ok

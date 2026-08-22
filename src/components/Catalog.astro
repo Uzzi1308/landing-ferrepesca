@@ -1,0 +1,80 @@
+---
+import { Download } from "@lucide/astro";
+import CategorySelector from "./CategorySelector.astro";
+import ProductCard from "./ProductCard.astro";
+import { categories } from "@data/categories";
+import { products } from "@data/products";
+import { siteConfig } from "@config/site";
+---
+
+<section id="catalogo" class="bg-gradient-to-b from-white to-slate-50/80 py-16 lg:py-24">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <!-- Encabezado -->
+    <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+      <div>
+        <p class="inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary">
+          Catálogo
+        </p>
+        <h2 class="mt-3 text-3xl font-black leading-tight text-primary-dark sm:text-4xl lg:text-5xl">
+          Encuentra lo que necesitas
+        </h2>
+        <p class="mt-4 max-w-2xl text-base leading-relaxed text-slate-600">
+          Explora nuestras categorías y descubre productos para pesca, ferretería, campo, herramientas, electricidad, jardinería, plomería, jarcería y hogar.
+        </p>
+      </div>
+      <a
+        class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-primary-dark px-6 py-3 text-sm font-extrabold text-white transition-all duration-300 hover:bg-primary hover:shadow-lg hover:-translate-y-0.5 focus:outline-none focus:ring-2 focus:ring-primary/50"
+        href={siteConfig.catalog.completePdf}
+      >
+        <Download size={18} aria-hidden="true" />
+        Descargar catálogo completo
+      </a>
+    </div>
+
+    <!-- Filtro de categorías -->
+    <div class="mt-10">
+      <CategorySelector categories={categories} />
+    </div>
+
+    <!-- Grid de productos: 4 columnas en pantallas grandes -->
+    <div
+      class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+      data-products-grid
+      aria-live="polite"
+    >
+      {products.map((product) => (
+        <ProductCard product={product} />
+      ))}
+    </div>
+  </div>
+</section>
+
+<script>
+  const buttons = Array.from(document.querySelectorAll("[data-category-button]"));
+  const cards = Array.from(document.querySelectorAll("[data-product-card]"));
+
+  function setActiveCategory(category) {
+    buttons.forEach((button) => {
+      const active = button.getAttribute("data-category-button") === category;
+      button.classList.toggle("is-active", active);
+      button.classList.toggle("border-primary-dark", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+
+    cards.forEach((card) => {
+      const visible = card.getAttribute("data-category") === category;
+      card.classList.toggle("hidden", !visible);
+      card.classList.toggle("animate-catalog-in", visible);
+    });
+  }
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const category = button.getAttribute("data-category-button");
+      if (category) setActiveCategory(category);
+    });
+  });
+
+  const firstCategory = buttons[0]?.getAttribute("data-category-button");
+  if (firstCategory) setActiveCategory(firstCategory);
+</script>

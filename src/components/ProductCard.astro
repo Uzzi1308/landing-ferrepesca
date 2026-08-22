@@ -1,0 +1,69 @@
+---
+import { MessageCircle, ArrowUpRight } from "@lucide/astro";
+
+import type { Product } from "@data/products";
+import { createProductQuoteUrl } from "@utils/whatsapp";
+
+type Props = {
+  product: Product;
+};
+
+const { product } = Astro.props;
+---
+
+<article
+  class="product-card group relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/20 hover:shadow-xl"
+  data-product-card
+  data-category={product.category}
+>
+  <!-- Imagen -->
+  <div class="relative overflow-hidden bg-slate-50">
+    <img
+      class="aspect-[4/3] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
+      src={product.image}
+      alt={`Imagen de ${product.name}`}
+      loading="lazy"
+      width="480"
+      height="360"
+    />
+
+    <!-- Overlay sutil -->
+    <div
+      class="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/10 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+    ></div>
+  </div>
+
+  <!-- Contenido -->
+  <div class="grid gap-3 p-4">
+    <div class="min-h-[3rem]">
+      <h3
+        class="line-clamp-2 text-sm font-bold leading-snug text-slate-800 transition-colors duration-300 group-hover:text-primary"
+      >
+        {product.name}
+      </h3>
+    </div>
+
+    <!-- Botón -->
+    <a
+      class="group/button inline-flex w-full items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-xs font-bold text-white shadow-sm transition-all duration-300 hover:bg-primary-dark hover:shadow-md focus:outline-none focus:ring-2 focus:ring-primary/30"
+      href={createProductQuoteUrl(product.name)}
+      aria-label={`Cotizar ${product.name} por WhatsApp`}
+    >
+      <MessageCircle
+        size={16}
+        strokeWidth={2.5}
+        aria-hidden="true"
+        class="transition-transform duration-300 group-hover/button:scale-110"
+      />
+
+      <span>Cotizar</span>
+
+      <ArrowUpRight
+        size={14}
+        strokeWidth={2.5}
+        aria-hidden="true"
+        class="ml-auto opacity-70 transition-transform duration-300 group-hover/button:translate-x-0.5 group-hover/button:-translate-y-0.5"
+      />
+    </a>
+  </div>
+</article>

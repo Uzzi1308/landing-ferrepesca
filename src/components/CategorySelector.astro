@@ -1,0 +1,68 @@
+---
+import { Brush, Droplets, Fish, Hammer, House, Leaf, Warehouse, Wheat, Zap } from "@lucide/astro";
+import type { Category } from "@data/categories";
+
+type Props = {
+  categories: Category[];
+};
+
+const { categories } = Astro.props;
+
+const icons = {
+  Brush,
+  Droplets,
+  Fish,
+  Hammer,
+  House,
+  Leaf,
+  Warehouse,
+  Wheat,
+  Zap,
+};
+---
+
+<div class="catalog-filter bg-white py-8 md:py-10" aria-label="Categorías del catálogo">
+  <div class="flex flex-wrap justify-center gap-2 md:gap-4 px-2">
+    {categories.map((category, index) => {
+      const Icon = icons[category.icon];
+      const isFirst = index === 0;
+
+      return (
+        <button
+          type="button"
+          class:list={[
+            // Base: chip redondeado con borde sutil
+            "group inline-flex items-center gap-2 md:gap-3 rounded-full border-2 px-3 md:px-6 py-1.5 md:py-3",
+            "transition-all duration-400 ease-in-out",
+            "hover:-translate-y-0.5 md:hover:-translate-y-1 hover:shadow-md",
+            "focus:outline-none focus:ring-2 focus:ring-[var(--category-color)]/30",
+
+            // Estado inactivo
+            "border-slate-200 bg-white text-slate-500",
+            "hover:bg-slate-50",
+
+            // Estado activo
+            "aria-[pressed=true]:border-[var(--category-color)]",
+            "aria-[pressed=true]:bg-[var(--category-color)]/10",
+            "aria-[pressed=true]:text-primary-dark",
+            "aria-[pressed=true]:shadow-sm",
+          ]}
+          style={`--category-color: ${category.color}`}
+          data-category-button={category.id}
+          aria-pressed={isFirst ? "true" : "false"}
+          aria-label={category.name}
+        >
+          <Icon
+            size={18}
+            strokeWidth={2}
+            class="text-[var(--category-color)] transition-all duration-400 ease-in-out group-hover:scale-110 group-hover:rotate-6"
+            aria-hidden="true"
+          />
+          <span class="text-xs md:text-sm font-semibold transition-opacity duration-400">
+            {category.name}
+          </span>
+        </button>
+      );
+    })}
+  </div>
+</div>

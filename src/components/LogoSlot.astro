@@ -1,0 +1,16 @@
+---
+type Props = {
+  variant?: "light" | "dark";
+};
+
+const { variant = "light" } = Astro.props;
+---
+
+<img
+  src="/images/logo/ferrepesca-logo.svg"
+  alt="Ferrepesca"
+  class:list={[
+    "h-auto w-25 transition duration-200 hover:scale-105",
+    variant === "dark" && "brightness-0 invert",
+  ]}
+/>

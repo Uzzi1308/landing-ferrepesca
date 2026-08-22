@@ -1,0 +1,21 @@
+{
+  "name": "ferrepesca-landing",
+  "version": "1.0.0",
+  "description": "Landing page estatica para Ferrepesca construida con Astro, Tailwind CSS y TypeScript.",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@lucide/astro": "^1.33.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "astro": "^7.2.4",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^7.0.2"
+  }
+}

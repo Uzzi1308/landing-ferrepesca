@@ -1,0 +1,97 @@
+---
+import { MessageCircle } from "@lucide/astro";
+import ButtonLink from "./ButtonLink.astro";
+import { createWhatsAppUrl } from "@utils/whatsapp";
+---
+
+<section class="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
+  <div
+    class="relative isolate mx-auto max-w-7xl overflow-hidden rounded-3xl bg-secundary px-6 py-14 shadow-xl sm:px-10 lg:py-16"
+  >
+    <!-- ========================================= -->
+    <!-- COLA DEL PEZ -->
+    <!-- Pegada a la pared y saliendo del contenedor -->
+    <!-- ========================================= -->
+    <div
+      class="pointer-events-none absolute left-0 top-1/2 hidden -translate-x-10 -translate-y-1/2 md:block lg:-translate-x-14"
+      aria-hidden="true"
+    >
+      <img
+        src="/images/logo/cola.svg"
+        alt=""
+        class="h-40 w-auto brightness-0 invert lg:h-52"
+      />
+    </div>
+
+    <!-- ========================================= -->
+    <!-- CABEZA DEL PEZ -->
+    <!-- Pegada a la pared y saliendo del contenedor -->
+    <!-- ========================================= -->
+    <div
+      class="pointer-events-none absolute right-0 top-1/2 hidden translate-x-10 -translate-y-1/2 md:block lg:translate-x-14"
+      aria-hidden="true"
+    >
+      <img
+        src="/images/logo/cabeza.svg"
+        alt=""
+        class="h-44 w-auto brightness-0 invert lg:h-56"
+      />
+    </div>
+
+    <!-- ========================================= -->
+    <!-- CONTENIDO PRINCIPAL -->
+    <!-- ========================================= -->
+    <div class="relative z-10 mx-auto max-w-3xl text-center">
+
+      <!-- Etiqueta -->
+      <div
+        class="mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-extrabold uppercase tracking-wide text-white"
+      >
+        <MessageCircle
+          size={17}
+          aria-hidden="true"
+        />
+
+        <span>Atención personalizada</span>
+      </div>
+
+      <!-- Título -->
+      <h2
+        class="text-3xl font-black tracking-tight !text-white sm:text-4xl lg:text-5xl"
+      >
+        ¿<span class="text-accent">Necesitas</span> algo?
+
+        <span class="block text-secondary">
+          Aquí te <span class="text-accent">ayudamos</span>
+        </span>
+      </h2>
+
+      <!-- Descripción -->
+      <p
+        class="mx-auto mt-5 max-w-2xl text-base leading-7 text-white/80 sm:text-lg"
+      >
+        Cotiza por WhatsApp y recibe asesoría personalizada para encontrar
+        justo lo que necesitas.
+      </p>
+
+      <!-- ========================================= -->
+      <!-- BOTONES -->
+      <!-- ========================================= -->
+      <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+
+        <ButtonLink
+          href={createWhatsAppUrl("Hola, quiero contactar a Ferrepesca.")}
+          variant="primary"
+          label="Contactar"
+        >
+          <MessageCircle
+            size={18}
+            aria-hidden="true"
+          />
+        </ButtonLink>
+
+
+      </div>
+    </div>
+  </div>
+</section>
