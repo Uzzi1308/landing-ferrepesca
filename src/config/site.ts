@@ -29,6 +29,8 @@ export const siteConfig = {
         "https://www.facebook.com/FerrepescaNayarit?locale=es_LA",
       instagram:
         "https://www.instagram.com/ferrepescanayarit?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",
+      tiktok: 
+        "https://www.tiktok.com/@ferrepesca.nayari",
     },
   },
 };
