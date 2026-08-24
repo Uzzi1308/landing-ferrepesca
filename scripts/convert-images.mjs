@@ -3,7 +3,7 @@ import fs from 'fs/promises';
 import path from 'path';
 
 //todo Carpeta donde están las imágenes originales.
-const imagesDir = './public/images/brands';
+const imagesDir = './public/images/hero';
 
 //* Formatos que serán convertidos.
 const supportedFormats = ['.jpg', '.jpeg', '.png'];
