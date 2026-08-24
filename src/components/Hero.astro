@@ -1,16 +1,14 @@
 ---
 import { ArrowRight, MessageCircle } from "@lucide/astro";
-
 import ButtonLink from "./ButtonLink.astro";
-
 import { createWhatsAppUrl } from "@utils/whatsapp";
 ---
 
 <section
   id="inicio"
-  class="relative flex min-h-[calc(100vh-5rem)] items-center justify-center overflow-hidden"
+  class="relative flex h-[calc(100dvh-72px)] min-h-[calc(100dvh-72px)] w-full items-center justify-center overflow-hidden"
 >
-  <!-- //* Imagen de fondo -->
+  <!-- Imagen de fondo -->
   <img
     src="/images/hero/ferrepesca-home.webp"
     alt=""
@@ -18,32 +16,28 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
     class="absolute inset-0 h-full w-full object-cover"
   />
 
-  <!-- //* Overlay para mejorar la lectura del contenido -->
+  <!-- Contenido centrado -->
   <div
-    class="absolute inset-0 bg-[#002350]/55"
-    aria-hidden="true"
-  ></div>
-
-  <!-- //* Contenido central -->
-  <div
-    class="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center px-6 py-20 text-center lg:px-8"
+    class="relative z-10 mx-auto flex h-full w-full max-w-4xl flex-col items-center justify-center px-6 text-center lg:px-8"
   >
-    <!-- //* Logo -->
+    <!-- Logo -->
     <img
       src="/images/logo/ferrepesca-logo.svg"
       alt="Ferrepesca"
-      class="w-[min(80vw,420px)]  drop-shadow-2xl"
+      class="w-[min(80vw,420px)] drop-shadow-2xl"
     />
 
-    <!-- //* Slogan -->
+    <!-- Slogan -->
     <p
-      class="mt-6 max-w-2xl text-lg font-semibold leading-8 text-white drop-shadow-md sm:text-xl"
+      class="mt-6 max-w-2xl text-lg font-semibold leading-8 text-[#002350] drop-shadow-sm sm:text-xl"
     >
-      Ferretería, pesca y campo. Todo lo que necesitas, en un solo lugar.
+      Los especialistas en pesca comercial y deportiva.
     </p>
 
-    <!-- //* Botones principales -->
-    <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+    <!-- Botones principales -->
+    <div
+      class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row"
+    >
       <ButtonLink
         href={createWhatsAppUrl(
           "Hola, quiero cotizar productos con Ferrepesca."
@@ -55,7 +49,7 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
 
       <ButtonLink
         href="#catalogo"
-        variant="outline"
+        variant="secondary"
         label="Ver catálogo"
       >
         <ArrowRight size={18} aria-hidden="true" />
