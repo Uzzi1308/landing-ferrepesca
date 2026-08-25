@@ -24,19 +24,22 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
     <img
       src="/images/logo/ferrepesca-logo.svg"
       alt="Ferrepesca"
-      class="w-[min(80vw,420px)] drop-shadow-2xl"
+      class="hero-anim w-[min(80vw,420px)] drop-shadow-2xl"
+      style="animation-delay: 0.1s;"
     />
 
     <!-- Slogan -->
     <p
-      class="mt-6 max-w-2xl text-lg font-semibold leading-8 text-[#002350] drop-shadow-sm sm:text-xl"
+      class="hero-anim mt-6 max-w-2xl text-lg font-semibold leading-8 text-[#002350] drop-shadow-sm sm:text-xl"
+      style="animation-delay: 0.3s;"
     >
       Los especialistas en pesca comercial y deportiva.
     </p>
 
     <!-- Botones principales -->
     <div
-      class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row"
+      class="hero-anim mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row"
+      style="animation-delay: 0.5s;"
     >
       <ButtonLink
         href={createWhatsAppUrl(
@@ -57,3 +60,29 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
     </div>
   </div>
 </section>
+
+<style>
+  .hero-anim {
+    opacity: 0;
+    animation: heroFadeUp 0.8s ease-out forwards;
+  }
+
+  @keyframes heroFadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-anim {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
+  }
+</style>

@@ -7,6 +7,7 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
 <section class="relative overflow-hidden bg-slate-50 py-16 sm:py-20">
   <div
     class="relative isolate mx-auto max-w-7xl overflow-hidden rounded-3xl bg-secundary px-6 py-14 shadow-xl sm:px-10 lg:py-16"
+    data-cta
   >
     <!-- ========================================= -->
     <!-- COLA DEL PEZ -->
@@ -45,7 +46,7 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
 
       <!-- Etiqueta -->
       <div
-        class="mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-extrabold uppercase tracking-wide text-white"
+        class="reveal-up mb-5 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-extrabold uppercase tracking-wide text-white"
       >
         <MessageCircle
           size={17}
@@ -57,7 +58,8 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
 
       <!-- Título -->
       <h2
-        class="text-3xl font-black tracking-tight !text-white sm:text-4xl lg:text-5xl"
+        class="reveal-up text-3xl font-black tracking-tight !text-white sm:text-4xl lg:text-5xl"
+        style="transition-delay: 0.1s;"
       >
         ¿<span class="text-accent">Necesitas</span> algo?
 
@@ -68,7 +70,8 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
 
       <!-- Descripción -->
       <p
-        class="mx-auto mt-5 max-w-2xl text-base leading-7 text-white/80 sm:text-lg"
+        class="reveal-up mx-auto mt-5 max-w-2xl text-base leading-7 text-white/80 sm:text-lg"
+        style="transition-delay: 0.2s;"
       >
         Cotiza por WhatsApp y recibe asesoría personalizada para encontrar
         justo lo que necesitas.
@@ -77,7 +80,10 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
       <!-- ========================================= -->
       <!-- BOTONES -->
       <!-- ========================================= -->
-      <div class="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+      <div
+        class="reveal-up mt-8 flex flex-col justify-center gap-3 sm:flex-row"
+        style="transition-delay: 0.3s;"
+      >
 
         <ButtonLink
           href={createWhatsAppUrl("Hola, quiero contactar a Ferrepesca.")}
@@ -95,3 +101,57 @@ import { createWhatsAppUrl } from "@utils/whatsapp";
     </div>
   </div>
 </section>
+
+<style>
+  /* Animación de entrada al hacer scroll — solo el contenido, no el fondo ni las decoraciones del pez */
+  .reveal-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+
+  .reveal-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal-up {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  const revealEls = Array.from(document.querySelectorAll("[data-cta] .reveal-up"));
+
+  function reveal(el) {
+    // Doble requestAnimationFrame: evita que el navegador se salte la
+    // transición cuando el bloque ya está visible al cargar la página.
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        el.classList.add("is-visible");
+      });
+    });
+  }
+
+  if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            reveal(entry.target);
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+    );
+
+    revealEls.forEach((el) => revealObserver.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+</script>

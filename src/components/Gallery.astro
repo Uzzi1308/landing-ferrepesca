@@ -86,7 +86,7 @@ const galleryColumns = [
 <section id="galeria" class="bg-gradient-to-b from-white to-slate-50/80 py-20">
   <div class="mx-auto max-w-7xl px-6 lg:px-8">
     <!-- Encabezado -->
-    <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+    <div class="reveal-up flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
       <div>
         <p class="inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary">
           Galería
@@ -102,14 +102,15 @@ const galleryColumns = [
 
     <!-- Galería Masonry -->
     <div class="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
-      {galleryColumns.map((column) => (
+      {galleryColumns.map((column, columnIndex) => (
         <div class="grid gap-4">
-          {column.map((item) => (
+          {column.map((item, itemIndex) => (
             <figure
               class:list={[
-                "group relative overflow-hidden rounded-xl shadow-sm ring-1 ring-black/5 transition-all duration-300 hover:shadow-lg hover:ring-primary/20",
+                "reveal-up group relative overflow-hidden rounded-xl shadow-sm ring-1 ring-black/5 transition-all duration-300 hover:shadow-lg hover:ring-primary/20",
                 item.height,
               ]}
+              style={`transition-delay: ${0.1 + (columnIndex * 3 + itemIndex) * 0.05}s;`}
             >
               <img
                 src={item.image}
@@ -132,3 +133,59 @@ const galleryColumns = [
     </div>
   </div>
 </section>
+
+<style>
+  /* Nota: .reveal-up ya se usa en las tarjetas con hover (transition-all).
+     Aquí solo agregamos el estado inicial oculto y el de "visible". */
+  .reveal-up {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  .reveal-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal-up {
+      opacity: 1;
+      transform: none;
+    }
+  }
+</style>
+
+<script>
+  // Revelado al hacer scroll (encabezado + cada foto de la galería)
+  const revealEls = Array.from(document.querySelectorAll("#galeria .reveal-up"));
+
+  function reveal(el) {
+    // Doble requestAnimationFrame: fuerza al navegador a pintar el estado
+    // inicial (opacity:0) ANTES de aplicar el estado final. Sin esto, si el
+    // elemento ya está visible al cargar la página, el navegador puede saltarse
+    // la transición y el cambio se ve "de golpe" en vez de animado.
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        el.classList.add("is-visible");
+      });
+    });
+  }
+
+  if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            reveal(entry.target);
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+    );
+
+    revealEls.forEach((el) => revealObserver.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+</script>

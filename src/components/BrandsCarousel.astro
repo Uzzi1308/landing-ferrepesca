@@ -11,26 +11,26 @@ const bottomRowInfinite = [...bottomRow, ...bottomRow, ...bottomRow];
 ---
 
 <section id="marcas" class="relative bg-gradient-to-b from-white to-slate-50/80 py-20">
-  <div class="section-shell relative z-10 text-center"> <!-- ⬅️ Agregado text-center -->
+  <div class="section-shell reveal-up relative z-10 text-center">
     <p class="section-kicker inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary">
       Marcas
     </p>
     <h2 class="mt-4 text-3xl font-black leading-tight sm:text-4xl">
       Trabajamos con marcas que <span class="text-primary">conoces</span> y en las que <span class="text-primary">confías</span>.
     </h2>
-    <p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-slate-600"> <!-- ⬅️ mx-auto para centrar -->
+    <p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
       Seleccionamos marcas y productos para ofrecerte opciones que se adapten a diferentes necesidades y presupuestos.
     </p>
   </div>
 
   <!-- Carrusel de marcas -->
-  <div class="relative mt-16 overflow-x-hidden"> <!-- ⬅️ Aumentado mt-12 a mt-16 -->
+  <div class="relative mt-16 overflow-x-hidden">
     <!-- Desvanecido izquierdo -->
     <div class="pointer-events-none absolute left-0 top-0 z-20 h-full w-24 bg-gradient-to-r from-white to-transparent lg:w-32"></div>
     <!-- Desvanecido derecho -->
     <div class="pointer-events-none absolute right-0 top-0 z-20 h-full w-24 bg-gradient-to-l from-white to-transparent lg:w-32"></div>
 
-    <div class="flex flex-col gap-12"> <!-- ⬅️ Cambiado gap-6 a gap-12 -->
+    <div class="flex flex-col gap-12">
       <!-- Fila superior (dirección derecha) -->
       <div class="">
         <div class="brand-track animate-scroll-right flex gap-6">
@@ -71,13 +71,33 @@ const bottomRowInfinite = [...bottomRow, ...bottomRow, ...bottomRow];
 </section>
 
 <style>
+  /* Animación de entrada al hacer scroll — solo aplica al bloque de texto */
+  .reveal-up {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+  }
+
+  .reveal-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal-up {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+
   /* Animaciones de desplazamiento infinito - más lentas */
   .animate-scroll-right {
-    animation: scrollRight 40s linear infinite; /* ⬅️ 25s → 40s */
+    animation: scrollRight 40s linear infinite;
   }
 
   .animate-scroll-left {
-    animation: scrollLeft 40s linear infinite; /* ⬅️ 25s → 40s */
+    animation: scrollLeft 40s linear infinite;
   }
 
   @keyframes scrollRight {
@@ -108,6 +128,14 @@ const bottomRowInfinite = [...bottomRow, ...bottomRow, ...bottomRow];
     will-change: transform;
   }
 
+  /* Pausar el carrusel para usuarios con preferencia de menos movimiento */
+  @media (prefers-reduced-motion: reduce) {
+    .animate-scroll-right,
+    .animate-scroll-left {
+      animation: none;
+    }
+  }
+
   /* Ajustes para pantallas pequeñas */
   @media (max-width: 640px) {
     .brand-card {
@@ -120,10 +148,46 @@ const bottomRowInfinite = [...bottomRow, ...bottomRow, ...bottomRow];
     }
     .animate-scroll-right,
     .animate-scroll-left {
-      animation-duration: 40s; 
+      animation-duration: 40s;
     }
     .flex-col.gap-12 {
-      gap: 2rem; 
+      gap: 2rem;
     }
   }
 </style>
+
+<script>
+  // Revelado al hacer scroll — solo el bloque de texto del encabezado
+  const revealEls = Array.from(document.querySelectorAll("#marcas .reveal-up"));
+
+  function reveal(el) {
+    // Doble requestAnimationFrame: fuerza al navegador a pintar el estado
+    // inicial (opacity:0) ANTES de aplicar el estado final. Sin esto, si el
+    // elemento ya está visible al cargar la página, el navegador puede saltarse
+    // la transición y el cambio se ve "de golpe" en vez de animado.
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        el.classList.add("is-visible");
+      });
+    });
+  }
+
+  if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            reveal(entry.target);
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+    );
+
+    revealEls.forEach((el) => revealObserver.observe(el));
+  } else {
+    // Fallback por si el navegador no soporta IntersectionObserver
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+</script>

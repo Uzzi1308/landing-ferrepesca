@@ -14,7 +14,9 @@ import { siteConfig } from "@config/site";
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 
     <!-- Encabezado -->
-    <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+    <div
+      class="reveal-up flex flex-col justify-between gap-6 lg:flex-row lg:items-end"
+    >
       <div>
         <p
           class="inline-block rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-primary"
@@ -35,8 +37,8 @@ import { siteConfig } from "@config/site";
         </p>
       </div>
 
-      <a
-        class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-primary-dark px-6 py-3 text-sm font-extrabold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-primary/50"
+      
+       <a class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-primary-dark px-6 py-3 text-sm font-extrabold text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-primary hover:shadow-lg focus:outline-none focus:ring-2 focus:ring-primary/50"
         href={siteConfig.catalog.completePdf}
       >
         <!-- Ícono de descarga -->
@@ -62,7 +64,7 @@ import { siteConfig } from "@config/site";
     </div>
 
     <!-- Filtro de categorías -->
-    <div class="mt-10">
+    <div class="reveal-up mt-10" style="transition-delay: 0.1s;">
       <CategorySelector categories={categories} />
     </div>
 
@@ -72,15 +74,75 @@ import { siteConfig } from "@config/site";
       data-products-grid
       aria-live="polite"
     >
-      {products.map((product) => (
-        <ProductCard product={product} />
+      {products.map((product, index) => (
+        <div
+          class="reveal-up"
+          style={`transition-delay: ${Math.min(index % 8, 7) * 0.06}s;`}
+        >
+          <ProductCard product={product} />
+        </div>
       ))}
     </div>
 
   </div>
 </section>
 
+<style>
+  .reveal-up {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+
+  .reveal-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal-up {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+
+  /* Animación para las tarjetas al cambiar de categoría */
+  @keyframes catalogIn {
+    from {
+      opacity: 0;
+      transform: translateY(12px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  :global(.animate-catalog-in) {
+    animation: catalogIn 0.4s ease-out forwards;
+  }
+</style>
+
 <script>
+  // Revelado al hacer scroll
+  const revealEls = Array.from(document.querySelectorAll(".reveal-up"));
+
+  const revealObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.15, rootMargin: "0px 0px -60px 0px" }
+  );
+
+  revealEls.forEach((el) => revealObserver.observe(el));
+
+  // Filtro de categorías (sin cambios en la lógica)
   const buttons = Array.from(
     document.querySelectorAll("[data-category-button]")
   );
